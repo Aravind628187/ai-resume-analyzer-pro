@@ -1,0 +1,509 @@
+/* =========================
+   PREMIUM RESUME ANALYSIS UI
+========================= */
+
+.ra-results-screen {
+  position: relative;
+  padding: 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+  animation: fadeIn 0.8s ease;
+}
+
+.ra-results-content {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* =========================
+   HERO CARD
+========================= */
+
+.ra-score-hero-card {
+  position: relative;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  padding: 40px;
+  border-radius: 32px;
+
+  background: rgba(8, 15, 40, 0.8);
+
+  backdrop-filter: blur(30px);
+
+  border: 1px solid rgba(132, 99, 255, 0.2);
+
+  overflow: hidden;
+
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255,255,255,0.05);
+}
+
+.ra-score-hero-card::before {
+  content: "";
+
+  position: absolute;
+
+  width: 500px;
+  height: 500px;
+
+  top: -250px;
+  right: -100px;
+
+  background: radial-gradient(
+    circle,
+    rgba(132,99,255,0.25),
+    transparent 70%
+  );
+
+  pointer-events: none;
+}
+
+.ra-score-left {
+  flex-shrink: 0;
+}
+
+.ra-score-right {
+  flex: 1;
+}
+
+.ra-status-badge {
+  display: inline-flex;
+
+  align-items: center;
+
+  padding: 10px 18px;
+
+  border-radius: 999px;
+
+  background: rgba(132,99,255,0.12);
+
+  color: #9d7dff;
+
+  font-size: 12px;
+
+  letter-spacing: 2px;
+
+  text-transform: uppercase;
+
+  border: 1px solid rgba(132,99,255,0.2);
+
+  margin-bottom: 18px;
+}
+
+.ra-main-rating {
+  font-size: 58px;
+
+  line-height: 1;
+
+  margin-bottom: 16px;
+
+  font-weight: 800;
+
+  background: linear-gradient(
+    90deg,
+    #ffffff,
+    #bca6ff
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ra-summary {
+  color: #9aa4c4;
+
+  font-size: 17px;
+
+  line-height: 1.8;
+
+  max-width: 700px;
+
+  margin-bottom: 28px;
+}
+
+/* =========================
+   STATS
+========================= */
+
+.ra-stats-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 18px;
+}
+
+.ra-stat-card {
+  padding: 22px;
+
+  border-radius: 22px;
+
+  background: rgba(255,255,255,0.03);
+
+  border: 1px solid rgba(255,255,255,0.06);
+
+  transition: 0.4s;
+}
+
+.ra-stat-card:hover {
+  transform: translateY(-6px);
+
+  border-color: rgba(132,99,255,0.4);
+
+  box-shadow:
+    0 15px 35px rgba(132,99,255,0.2);
+}
+
+.ra-stat-card h2 {
+  font-size: 40px;
+
+  margin-bottom: 8px;
+
+  color: #9d7dff;
+}
+
+.ra-stat-card span {
+  color: #9aa4c4;
+
+  font-size: 15px;
+}
+
+.ra-stat-card.warning h2 {
+  color: #ffb74d;
+}
+
+/* =========================
+   GRID
+========================= */
+
+.ra-grid-two {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 24px;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.ra-card {
+  background: rgba(8,15,40,0.82);
+
+  border: 1px solid rgba(132,99,255,0.15);
+
+  border-radius: 28px;
+
+  padding: 30px;
+
+  backdrop-filter: blur(20px);
+
+  transition: all .4s ease;
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+.ra-card:hover {
+  transform: translateY(-5px);
+
+  border-color: rgba(132,99,255,0.35);
+
+  box-shadow:
+    0 15px 40px rgba(132,99,255,0.15);
+}
+
+.ra-card-header {
+  margin-bottom: 24px;
+}
+
+.ra-card-header h3 {
+  font-size: 34px;
+
+  font-weight: 700;
+
+  color: white;
+}
+
+/* =========================
+   TAGS
+========================= */
+
+.ra-tags {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 14px;
+}
+
+.ra-tag {
+  padding: 12px 18px;
+
+  border-radius: 999px;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.ra-tag:hover {
+  transform: scale(1.08);
+}
+
+.ra-tag.success {
+  color: #00e676;
+
+  border: 1px solid rgba(0,230,118,.35);
+
+  background: rgba(0,230,118,.08);
+}
+
+.ra-tag.danger {
+  color: #ff5c7a;
+
+  border: 1px solid rgba(255,92,122,.35);
+
+  background: rgba(255,92,122,.08);
+}
+
+/* =========================
+   SUGGESTIONS
+========================= */
+
+.ra-suggestions {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.ra-suggestion-item {
+  display: flex;
+
+  align-items: center;
+
+  gap: 20px;
+
+  padding: 22px;
+
+  border-radius: 22px;
+
+  background: rgba(255,255,255,0.03);
+
+  border: 1px solid rgba(255,255,255,0.06);
+
+  transition: .35s;
+}
+
+.ra-suggestion-item:hover {
+  transform: translateX(8px);
+
+  border-color: rgba(132,99,255,0.3);
+}
+
+.ra-icon-box {
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 16px;
+
+  background: rgba(255,183,77,.15);
+
+  color: #ffb74d;
+
+  font-size: 20px;
+}
+
+.ra-label {
+  color: #ffb74d;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  letter-spacing: 2px;
+
+  display: block;
+
+  margin-bottom: 4px;
+}
+
+.ra-suggestion-item p {
+  color: white;
+
+  font-size: 17px;
+}
+
+/* =========================
+   SUCCESS BOX
+========================= */
+
+.ra-success-box {
+  padding: 30px;
+
+  text-align: center;
+
+  border-radius: 24px;
+
+  background: rgba(0,230,118,.08);
+
+  border: 1px solid rgba(0,230,118,.2);
+
+  color: #00e676;
+
+  font-size: 18px;
+
+  font-weight: 600;
+}
+
+/* =========================
+   QUESTIONS
+========================= */
+
+.ra-questions {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.ra-question-item {
+  display: flex;
+
+  align-items: center;
+
+  gap: 20px;
+
+  padding: 22px;
+
+  border-radius: 22px;
+
+  background: rgba(255,255,255,0.03);
+
+  border: 1px solid rgba(255,255,255,0.06);
+
+  transition: .35s;
+}
+
+.ra-question-item:hover {
+  transform: translateX(8px);
+
+  border-color: rgba(132,99,255,.3);
+}
+
+.ra-question-number {
+  min-width: 58px;
+  height: 58px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 16px;
+
+  background: linear-gradient(
+    135deg,
+    #7c5cff,
+    #a678ff
+  );
+
+  color: white;
+
+  font-weight: 700;
+}
+
+.ra-question-text {
+  color: white;
+
+  font-size: 17px;
+}
+
+/* =========================
+   SCROLL ANIMATION
+========================= */
+
+.ra-card,
+.ra-score-hero-card {
+  animation: slideUp .8s ease;
+}
+
+/* =========================
+   KEYFRAMES
+========================= */
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 992px) {
+
+  .ra-score-hero-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .ra-grid-two {
+    grid-template-columns: 1fr;
+  }
+
+  .ra-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ra-main-rating {
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .ra-results-screen {
+    padding: 20px;
+  }
+
+  .ra-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ra-card-header h3 {
+    font-size: 24px;
+  }
+
+  .ra-main-rating {
+    font-size: 34px;
+  }
+}
