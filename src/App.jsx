@@ -205,15 +205,32 @@ setResult({
       )}
 
       <footer className="footer">
-      
-        <div className="ra-footer-tagline">
-         Developed by Chinthamanu Aravind Kumar
-       </div>
-        <p>chinthamanaravind@gmail.com</p>
-       <div className="ra-footer-company">
-           In collaboration with Digital Heroes
-       </div>
-      </footer>
+  <div className="footer-content">
+    <h3>AI Resume Analyzer</h3>
+
+    <p className="footer-tagline">
+      Developed by <span>Chinthamanu Aravind Kumar</span>
+    </p>
+
+    <div className="footer-links">
+      <a
+        href="https://digitalheroesco.com"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Digital Heroes
+      </a>
+
+      <a href="mailto:chithamanuaravind@gmail.com">
+        Contact Me
+      </a>
+    </div>
+
+    <p className="footer-copy">
+      © 2026 AI Resume Analyzer. All Rights Reserved.
+    </p>
+  </div>
+</footer>
     </div>
   );
 }
